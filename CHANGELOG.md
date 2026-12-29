@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.4](https://github.com/langchain-ai/langsmith-javascript/compare/v0.16.3...v0.16.4) (2026-12-29)
+
+
+### Features
+
+* **sandbox-deployments:** share one sandbox per environment and run task tools on the platform ([288444a](https://github.com/langchain-ai/langsmith-javascript/commit/288444a4db19857e8d520d3c2c0f935ee55a6001))
+
 ## [0.16.3](https://github.com/langchain-ai/langsmith-javascript/compare/v0.16.2...v0.16.3) (2026-12-29)
 
 
